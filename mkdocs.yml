@@ -1,0 +1,10 @@
+site_name: SASP Fase 1
+
+nav:
+  - Home: index.md
+  - Sostenibilidad: sostenibilidad.md
+  - ODS: ods.md
+  - Reflexiones: reflexiones.md
+
+theme: mkdocs
+language: es
